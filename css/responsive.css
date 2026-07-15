@@ -164,41 +164,219 @@
 
   .quote-content { max-width: 720px; }
 
-  /* Centering and scaling passcode card on desktop */
+  /* Premium side-by-side passcode panel redesign for desktop */
   .scene-one-shell {
-    overflow-y: auto;
-    padding: 2rem 0;
+    overflow: hidden; /* No scrollbars on desktop */
+    display: grid;
+    place-items: center;
+    width: 100vw;
+    height: 100vh;
   }
 
   .passcode-panel {
-    width: min(100%, 500px);
-    margin-top: 0;
-    align-self: start;
-    margin: auto;
+    display: flex;
+    flex-direction: row;
+    align-items: center;
+    justify-content: center;
+    width: min(95vw, 900px);
+    height: auto;
+    max-height: 90vh;
+    padding: 2rem 2.5rem;
+    gap: 40px; /* 40px gap between columns */
+    margin: 0;
+    box-shadow: var(--glass-shadow);
+  }
+
+  .polaroid-wrap {
+    flex: 0 0 45%;
+    max-width: 45%;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    gap: 0.8rem;
   }
 
   .polaroid-frame {
-    width: 290px;
+    width: 100%;
+    max-width: 320px;
+    padding: 0.8rem 0.8rem 1rem;
+    transform: rotate(-2deg);
+  }
+
+  .polaroid-photo {
+    width: 100%;
+    aspect-ratio: 1 / 1;
+    background: #ffffff;
+  }
+
+  .portrait {
+    object-fit: contain; /* Full photo visible without cropping */
+    width: 100%;
+    height: 100%;
+    object-position: center;
+  }
+
+  .handwritten-caption {
+    font-size: 1.25rem;
+    margin: 0.4rem 0 0 0;
+    text-align: center;
+    white-space: nowrap;
+  }
+
+  .passcode-content {
+    flex: 0 0 55%;
+    max-width: 55%;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    gap: 1.2rem;
+  }
+
+  .passcode-content h1 {
+    font-size: 1.8rem;
+    text-align: center;
+    margin: 0;
+  }
+
+  .digit-display {
+    gap: 0.4rem;
+  }
+
+  .digit-slot {
+    min-height: 48px;
+    line-height: 48px;
+    font-size: 1.15rem;
+  }
+
+  .keypad-grid {
+    gap: 0.5rem;
   }
 
   .glass-key {
-    min-height: 62px;
+    min-height: 48px;
     font-size: 1.15rem;
+  }
+
+  /* Enter button styling for desktop */
+  .glass-key--wide {
+    background: #000000;
+    color: #ffffff;
+    border: 1px solid #000000;
+    border-radius: var(--r-md);
+    box-shadow: 0 4px 12px rgba(0, 0, 0, 0.15);
+  }
+
+  .glass-key--wide:hover {
+    background: #222222;
+    border-color: #222222;
+    box-shadow: 0 6px 16px rgba(0, 0, 0, 0.25);
+  }
+
+  .helper-text {
+    font-size: 0.75rem;
+    margin: 0;
+  }
+
+  /* Premium Vintage Letter Scene 5 Redesign for Desktop */
+  .scroll-flow-container {
+    width: min(70vw, 620px) !important; /* Letter width: ~600px (620px), max-width: 70vw */
+    height: auto !important;
+    display: flex !important;
+    flex-direction: column !important;
+    align-items: center !important;
+    justify-content: center !important;
+    gap: 10px !important; /* Slightly reduced gap to fit screen height */
+    position: absolute !important;
+    top: calc(50% + 30px) !important; /* Shifted down to keep top and bottom fully visible */
+    left: 50% !important;
+    transform: translate(-50%, -50%) !important; /* Fixed position centered, ignore JS scaling */
+  }
+
+  .desk-letter,
+  .desk-scroll {
+    width: 100% !important;
+    height: 498px !important; /* Reduced scroll height to 498px since text is more compact */
+    max-height: 498px !important;
+    display: flex !important;
+    flex-direction: column !important;
+    align-items: center !important;
+  }
+
+  .scroll-roller-top {
+    position: relative !important;
+    top: 0 !important;
+    left: 0 !important;
+    width: calc(100% + 24px) !important;
+  }
+
+  .scroll-body-wrapper {
+    position: relative !important;
+    top: 0 !important;
+    left: 0 !important;
+    width: 100% !important;
+    max-height: 470px !important; /* Cap open height to 470px */
+    margin-top: -2px !important;
+    margin-bottom: -2px !important;
+    z-index: 2 !important;
+  }
+
+  .scroll-roller-bottom {
+    position: relative !important;
+    top: 0 !important; /* Ignore the GSAP inline top offset */
+    left: 0 !important;
+    width: calc(100% + 24px) !important;
+  }
+
+  .scroll-writing-area {
+    width: 100% !important;
+    max-width: 100% !important;
+    padding: 25px 50px 30px !important; /* Top padding 25px, Bottom padding 30px */
+    box-sizing: border-box !important;
+    display: flex !important;
+    flex-direction: column !important;
+    justify-content: center !important;
+  }
+
+  .letter-text {
+    font-size: 16px !important; /* Body text 16px (about 6% reduction from 17px) */
+    line-height: 1.6 !important; /* line-height 1.6 (about 11% reduction from 1.8) */
+    text-align: center !important;
+  }
+
+  .letter-signoff-group {
+    margin-top: 2px !important; /* Reduced spacing before the signature, moving it upward */
+  }
+
+  .signoff-line-1,
+  .signoff-line-2 {
+    font-size: 30px !important; /* Kept signature font size unchanged */
+  }
+
+  #letter-continue-btn {
+    margin: 5px auto 0 !important;
+    padding: 10px 32px !important; /* Slightly more compact button */
+    font-size: 15px !important;
+    border-radius: 999px !important;
+  }
+
+  .scene-five-caption {
+    width: min(90vw, 520px) !important;
+    margin-top: 5px !important;
+    padding: 0.5rem 1.2rem !important; /* Slightly more compact caption */
   }
 }
 
 /* Large Desktop */
 @media (min-width: 1280px) {
   .passcode-panel {
-    width: min(100%, 540px);
-    margin-top: 0;
+    width: min(95vw, 940px);
   }
   .polaroid-frame {
-    width: 310px;
+    max-width: 340px;
   }
   .glass-key {
-    min-height: 68px;
-    font-size: 1.2rem;
+    min-height: 52px;
   }
   .cake-rise { width: min(46vw, 300px); height: 280px; }
 }

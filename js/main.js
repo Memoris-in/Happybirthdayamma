@@ -1598,7 +1598,7 @@
 
     // Typewriter animation starts right after unrolling completes (0.95s + 1.35s = 2.30s -> delay to 2.45s)
     gsap.delayedCall(2.45, () => {
-      const bodyTextStr = "Dearest Amma,\n\nOn your special day, I want you to know how grateful I am to have you in my life. You are not just my mother, but my first teacher, my guide, my greatest strength, and my safest place.\n\nEvery smile I wear carries your love, and every success I achieve is because of your endless sacrifices, encouragement, and faith in me. Thank you for your patience, your comforting words, and for believing in me even when I doubted myself.\n\nYou have filled my life with love, happiness, and beautiful memories that I will cherish forever. I pray this birthday brings you the same joy and love that you have always given to everyone around you.\n\nMay you always stay healthy, happy, and blessed. I promise to make you proud and give you all the happiness you truly deserve.";
+      const bodyTextStr = "Dearest Amma,\n\nOn your special day, I want you to know how grateful I am to have you in my life. You are not just my mother, but my first teacher, my guide, my greatest strength, and my safest place.\n\nEvery smile I wear carries your love, and every success I achieve is because of your endless sacrifices, encouragement, and faith in me.\n\nI pray this birthday brings you the same joy and love that you have always given to everyone around you.\n\nMay you always stay healthy, happy, and blessed.";
 
       letterText.innerHTML = '';
       const charSpans = [];
