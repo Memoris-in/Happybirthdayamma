@@ -714,7 +714,7 @@ button { font: inherit; }
   grid-column: 1 / -1;
   background: linear-gradient(135deg, var(--magenta) 0%, var(--magenta-bright) 100%);
   border-color: var(--magenta-light);
-  color: #ffffff;
+  color: #000000;
   box-shadow: 0 8px 24px rgba(255, 111, 174, 0.25);
 }
 

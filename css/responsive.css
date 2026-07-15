@@ -163,11 +163,43 @@
   .loading-heart-wrap { width: 110px; height: 110px; }
 
   .quote-content { max-width: 720px; }
+
+  /* Centering and scaling passcode card on desktop */
+  .scene-one-shell {
+    overflow-y: auto;
+    padding: 2rem 0;
+  }
+
+  .passcode-panel {
+    width: min(100%, 500px);
+    margin-top: 0;
+    align-self: start;
+    margin: auto;
+  }
+
+  .polaroid-frame {
+    width: 290px;
+  }
+
+  .glass-key {
+    min-height: 62px;
+    font-size: 1.15rem;
+  }
 }
 
 /* Large Desktop */
 @media (min-width: 1280px) {
-  .passcode-panel { width: min(100%, 480px); }
+  .passcode-panel {
+    width: min(100%, 540px);
+    margin-top: 0;
+  }
+  .polaroid-frame {
+    width: 310px;
+  }
+  .glass-key {
+    min-height: 68px;
+    font-size: 1.2rem;
+  }
   .cake-rise { width: min(46vw, 300px); height: 280px; }
 }
 
