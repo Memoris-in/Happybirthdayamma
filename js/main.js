@@ -14,8 +14,8 @@
   const countdownNumber = document.getElementById('countdown-number');
 
   /* ─── Configuration ──────────────────────────────────────── */
-  const correctPassword = '18072007';
-  const birthdayGirlName = "KEERTHI";
+  const correctPassword = '16071987';
+  const birthdayGirlName = "AMMA";
   const prefersReducedMotion = window.matchMedia('(prefers-reduced-motion: reduce)').matches;
 
   const scenes = [sceneOne, sceneTwo, sceneThree, sceneFour, sceneFive];
@@ -740,10 +740,10 @@
 
     // Quote cycling
     const quotes = [
-      'You unlocked a little surprise made just for you ❤️',
-      'Every memory with you holds a beautiful story…',
-      'Ready? ✨',
-      "Let's celebrate your most special day 💜"
+      "Your love is the safest place I have ever known, Amma ❤️",
+      "No gift can ever match everything you have given and sacrificed for me...",
+      "You are my first home, my first teacher, and my forever hero.",
+      "I am so proud to call you my Amma. Happy Birthday to the strongest woman in my life ✨"
     ];
 
     const quoteEl = document.getElementById('quote-text');
@@ -1340,8 +1340,8 @@
         duration: 1.38, ease: 'power3.out'
       })
 
-      // 3. KEERTHI
-      .add(() => { if (nameEl) nameEl.textContent = birthdayGirlName; }, '+=1.15')
+      // 3. AMMA ❤️
+      .add(() => { if (nameEl) nameEl.textContent = 'AMMA ❤️'; }, '+=1.15')
       .to(nameEl, {
         opacity: 1, scale: 1.0, filter: 'blur(0px)', y: 0,
         duration: 1.38, ease: 'power3.out'
@@ -1598,7 +1598,7 @@
 
     // Typewriter animation starts right after unrolling completes (0.95s + 1.35s = 2.30s -> delay to 2.45s)
     gsap.delayedCall(2.45, () => {
-      const bodyTextStr = "Thank you for being the gentle light in my life.\n\nYour kindness, warmth, and steady love have always made every ordinary day feel special.\n\nI hope this little note reminds you how deeply cherished you are.";
+      const bodyTextStr = "Dearest Amma,\n\nOn your special day, I want you to know how grateful I am to have you in my life. You are not just my mother, but my first teacher, my guide, my greatest strength, and my safest place.\n\nEvery smile I wear carries your love, and every success I achieve is because of your endless sacrifices, encouragement, and faith in me. Thank you for your patience, your comforting words, and for believing in me even when I doubted myself.\n\nYou have filled my life with love, happiness, and beautiful memories that I will cherish forever. I pray this birthday brings you the same joy and love that you have always given to everyone around you.\n\nMay you always stay healthy, happy, and blessed. I promise to make you proud and give you all the happiness you truly deserve.";
 
       letterText.innerHTML = '';
       const charSpans = [];
@@ -1768,9 +1768,6 @@
 
       // Function to go to ending screen
       const goToEnding = () => {
-        // Clear the auto-continue timer
-        window.clearTimeout(autoTimer);
-        
         // Disable button immediately
         continueBtn.disabled = true;
         continueBtn.style.pointerEvents = 'none';
@@ -1820,7 +1817,7 @@
             t1.textContent = 'Thank You';
             t1.style.cssText = `margin:0; font-family:'Great Vibes',cursive; font-size:3.5rem; color:#f9c74f; text-shadow:0 0 30px rgba(249,199,79,0.7);`;
             const t2 = document.createElement('p');
-            t2.textContent = 'for being part of this beautiful journey ❤️';
+            t2.textContent = 'No words can ever express how much I love you, Amma ❤️';
             t2.style.cssText = `margin:0; font-family:'Cormorant Garamond',serif; font-size:1.1rem; font-style:italic; color:rgba(252,228,236,0.8); text-align:center; max-width:280px; line-height:1.7;`;
             const t3 = document.createElement('p');
             t3.textContent = 'Made with ❤️ by MEMORIS';
@@ -1871,15 +1868,7 @@
       // Button click handler
       continueBtn.addEventListener('click', goToEnding, { once: true });
 
-      // Auto-continue after 20 seconds if button not clicked
-      const autoTimer = window.setTimeout(() => {
-        if (continueBtn.style.pointerEvents !== 'none') {
-          goToEnding();
-        }
-      }, 20000);
 
-      // Cancel auto-timer if user clicks manually
-      continueBtn.addEventListener('click', () => window.clearTimeout(autoTimer), { once: true });
     });
   };
 

@@ -1,0 +1,40 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 280 280" width="280" height="280">
+  <defs>
+    <!-- Base Pink Gradient -->
+    <linearGradient id="basePinkGrad" x1="0%" y1="0%" x2="0%" y2="100%">
+      <stop offset="0%" stop-color="#FFB7D8" />
+      <stop offset="100%" stop-color="#FF85C0" />
+    </linearGradient>
+    
+    <!-- Ribbon Gradient -->
+    <linearGradient id="ribbonPinkGrad" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#FF6FAE" />
+      <stop offset="50%" stop-color="#FF85C0" />
+      <stop offset="100%" stop-color="#FF6FAE" />
+    </linearGradient>
+    
+    <!-- Glossy Highlight Overlay -->
+    <linearGradient id="glossGrad" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#ffffff" stop-opacity="0.35" />
+      <stop offset="40%" stop-color="#ffffff" stop-opacity="0.05" />
+      <stop offset="100%" stop-color="#ffffff" stop-opacity="0" />
+    </linearGradient>
+    
+    <!-- Outer Soft Shadow -->
+    <filter id="softShadow" x="-20%" y="-20%" width="140%" height="140%">
+      <feDropShadow dx="0" dy="16" stdDeviation="20" flood-color="#5B4354" flood-opacity="0.18" />
+    </filter>
+  </defs>
+
+  <!-- Box Base Body -->
+  <g filter="url(#softShadow)">
+    <rect x="50" y="130" width="180" height="120" rx="14" fill="url(#basePinkGrad)" />
+    <!-- Gloss highlight -->
+    <rect x="50" y="130" width="180" height="120" rx="14" fill="url(#glossGrad)" pointer-events="none" />
+    
+    <!-- Vertical Satin Ribbon -->
+    <rect x="124" y="130" width="32" height="120" fill="url(#ribbonPinkGrad)" />
+    <!-- Ribbon Highlights for satin sheen -->
+    <rect x="138" y="130" width="4" height="120" fill="#ffffff" opacity="0.25" />
+  </g>
+</svg>

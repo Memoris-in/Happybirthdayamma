@@ -1,0 +1,75 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 280 280" width="280" height="280">
+  <defs>
+    <!-- Base Pink Gradient -->
+    <linearGradient id="basePinkGrad" x1="0%" y1="0%" x2="0%" y2="100%">
+      <stop offset="0%" stop-color="#FFB7D8" />
+      <stop offset="100%" stop-color="#FF85C0" />
+    </linearGradient>
+
+    <!-- Lid Pink Gradient -->
+    <linearGradient id="lidPinkGrad" x1="0%" y1="0%" x2="0%" y2="100%">
+      <stop offset="0%" stop-color="#FFF6FB" />
+      <stop offset="100%" stop-color="#FFB7D8" />
+    </linearGradient>
+
+    <!-- Ribbon Gradient -->
+    <linearGradient id="ribbonPinkGrad" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#FF6FAE" />
+      <stop offset="50%" stop-color="#FF85C0" />
+      <stop offset="100%" stop-color="#FF6FAE" />
+    </linearGradient>
+
+    <!-- Ribbon Vert Gradient (for bow curves) -->
+    <linearGradient id="ribbonVertGrad" x1="0%" y1="0%" x2="0%" y2="100%">
+      <stop offset="0%" stop-color="#FFB7D8" />
+      <stop offset="100%" stop-color="#FF6FAE" />
+    </linearGradient>
+
+    <!-- Glossy Highlight Overlay -->
+    <linearGradient id="glossGrad" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#ffffff" stop-opacity="0.35" />
+      <stop offset="40%" stop-color="#ffffff" stop-opacity="0.05" />
+      <stop offset="100%" stop-color="#ffffff" stop-opacity="0" />
+    </linearGradient>
+
+    <!-- Outer Soft Shadow -->
+    <filter id="softShadow" x="-20%" y="-20%" width="140%" height="140%">
+      <feDropShadow dx="0" dy="16" stdDeviation="20" flood-color="#5B4354" flood-opacity="0.18" />
+    </filter>
+  </defs>
+
+  <g filter="url(#softShadow)">
+    <!-- Box Base Body -->
+    <rect x="50" y="130" width="180" height="120" rx="14" fill="url(#basePinkGrad)" />
+    <!-- Base Gloss Highlight -->
+    <rect x="50" y="130" width="180" height="120" rx="14" fill="url(#glossGrad)" pointer-events="none" />
+    
+    <!-- Vertical Satin Ribbon on Base -->
+    <rect x="124" y="130" width="32" height="120" fill="url(#ribbonPinkGrad)" />
+    <!-- Ribbon Highlights for satin sheen -->
+    <rect x="138" y="130" width="4" height="120" fill="#ffffff" opacity="0.25" />
+
+    <!-- Ribbon Tails (hanging down under the lid) -->
+    <path d="M125 125 L100 175 L115 175 L135 125 Z" fill="#FF6FAE" opacity="0.9" />
+    <path d="M155 125 L180 175 L165 175 L145 125 Z" fill="#FF6FAE" opacity="0.9" />
+
+    <!-- Lid Body -->
+    <rect x="44" y="95" width="192" height="34" rx="8" fill="url(#lidPinkGrad)" stroke="#FFA3CE" stroke-width="1" />
+    
+    <!-- Vertical Ribbon Segment on Lid -->
+    <rect x="124" y="95" width="32" height="34" fill="url(#ribbonPinkGrad)" />
+    
+    <!-- Bow Loops (3D Satin Ribbon style) -->
+    <!-- Left Loop -->
+    <path d="M140 95 C110 50, 70 65, 110 93 C120 100, 132 98, 140 95 Z" fill="url(#ribbonVertGrad)" stroke="#FF6FAE" stroke-width="1" />
+    <path d="M140 95 C120 65, 90 75, 120 93 Z" fill="#ffffff" opacity="0.25" />
+
+    <!-- Right Loop -->
+    <path d="M140 95 C170 50, 210 65, 170 93 C160 100, 148 98, 140 95 Z" fill="url(#ribbonVertGrad)" stroke="#FF6FAE" stroke-width="1" />
+    <path d="M140 95 C160 65, 190 75, 160 93 Z" fill="#ffffff" opacity="0.25" />
+
+    <!-- Center Knot -->
+    <rect x="128" y="87" width="24" height="15" rx="5" fill="#FF6FAE" stroke="#FF85C0" stroke-width="1" />
+    <circle cx="140" cy="94" r="4" fill="#ffffff" opacity="0.3" />
+  </g>
+</svg>
